@@ -1,74 +1,155 @@
 <!DOCTYPE html>
+<!-- Automatisch erzeugt aus locales/de.json mit scripts/baue-datenschutz-html.ts – nicht von Hand ändern. -->
 <html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datenschutzerklärung – my.erni</title>
+  <title>Datenschutz &amp; AGB – my.erni</title>
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      color: #1a1a1a;
-      line-height: 1.7;
-    }
-    h1 { color: #1D9E75; font-size: 28px; margin-bottom: 8px; }
-    h2 { color: #0F6E56; font-size: 18px; margin-top: 40px; }
-    p, li { font-size: 16px; color: #4a4a4a; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5faf7; color: #1a1a1a;
+      padding: 40px 20px; max-width: 680px; margin: 0 auto; line-height: 1.7; }
+    header { text-align: center; margin-bottom: 32px; }
+    header .logo { font-size: 28px; color: #1D9E75; font-weight: 300; }
+    header .logo b { font-weight: 700; }
+    header p { color: #888; font-size: 14px; }
+    h1.teil { font-size: 24px; margin: 36px 0 14px; }
+    .card { background: #fff; border-radius: 16px; padding: 24px 28px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+    h2 { font-size: 15px; font-weight: 700; color: #1D9E75; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+    p, li { font-size: 15px; color: #4a4a4a; }
+    p + p, p + ul, ul + p { margin-top: 10px; }
+    ul { padding-left: 18px; }
+    li { margin-bottom: 4px; }
     a { color: #1D9E75; }
-    .updated { color: #888; font-size: 14px; margin-bottom: 40px; }
+    footer { text-align: center; color: #aaa; font-size: 13px; margin-top: 40px; }
   </style>
 </head>
 <body>
+  <header>
+    <div class="logo">my.<b>erni</b></div>
+    <p>Datenschutzerklärung &amp; Nutzungsbedingungen</p>
+  </header>
 
-<h1>Datenschutzerklärung</h1>
-<p class="updated">Zuletzt aktualisiert: Juli 2026</p>
+  <h1 class="teil">Datenschutzerklärung</h1>
 
-<p>Der Schutz deiner persönlichen Daten ist uns wichtig. Diese Datenschutzerklärung informiert dich darüber, welche Daten die App <strong>my.erni</strong> erhebt, wie wir sie verwenden und welche Rechte du hast.</p>
+  <div class="card">
+    <h2>1. Verantwortlich</h2>
+    <p>Verantwortlich für die Datenverarbeitung in my.erni – Mein digitales Kochbuch ist:<br>Marie-Claire Schnur<br>E-Mail: <a href="mailto:erni.meinkochbuch@gmail.com">erni.meinkochbuch@gmail.com</a></p>
+    <p>my.erni wird von mir als Privatperson entwickelt und ist derzeit kostenlos. Am besten erreichst du mich per E-Mail. Sobald my.erni kostenpflichtig wird, ergänze ich hier eine Postanschrift.</p>
+  </div>
 
-<h2>1. Verantwortliche Person</h2>
-<p>
-  Marie-Claire Schnur<br>
-  E-Mail: <a href="mailto:erni.meinkochbuch@gmail.com">erni.meinkochbuch@gmail.com</a>
-</p>
+  <div class="card">
+    <h2>2. Welche Daten wir verarbeiten</h2>
+    <ul><li>Konto: E-Mail-Adresse und Passwort (nur verschlüsselt gespeichert)</li><li>Profil: Profilname, Profilbild, Ernährungsform, Ziele, Unverträglichkeiten und Gesundheitsmodi</li><li>Deine Inhalte: Rezepte, Fotos von Rezepten, Sammlungen, Wochenplan, Einkaufsliste, Bewertungen und Notizen</li><li>Vorrat und Weinkeller: Lager, Artikel, Mengen, Ablaufdaten, Weinangaben, Fotos von Etiketten und die Namen von Personen, die mitbewerten</li><li>Familie: Mitgliedschaft, Anzeigename und wer was angelegt oder abgehakt hat</li><li>Nutzung: Zähler für die kostenlosen Kontingente (z. B. Anzahl Scans pro Monat)</li><li>Freiwillig: Antworten aus dem Start-Fragebogen und Feedback mit Bewertung und Profilname</li></ul>
+    <p>Es gibt keine Werbung, kein Tracking und keine Analyse-Werkzeuge von Drittanbietern. Erinnerungen sind lokale Mitteilungen auf deinem Gerät.</p>
+  </div>
 
-<h2>2. Welche Daten wir erheben</h2>
-<p>Bei der Nutzung von my.erni werden folgende Daten verarbeitet:</p>
-<ul>
-  <li><strong>E-Mail-Adresse:</strong> zur Erstellung und Verwaltung deines Kontos</li>
-  <li><strong>Rezepte und Fotos:</strong> die du selbst in der App speicherst</li>
-  <li><strong>Ernährungspräferenzen:</strong> z.B. Unverträglichkeiten und Ernährungsform, die du freiwillig angibst</li>
-  <li><strong>Nutzungsstatistiken:</strong> z.B. Anzahl der Scans (anonym, nur zur Anzeige in der App)</li>
-</ul>
+  <div class="card">
+    <h2>3. Unverträglichkeiten und Gesundheitsangaben</h2>
+    <p>Unverträglichkeiten, Allergien und Gesundheitsmodi sind Gesundheitsdaten. Du gibst sie freiwillig an. Damit willigst du ein, dass wir sie speichern und für das Anpassen von Rezepten und für Ernis Tipps verwenden. Dafür werden sie auch an unseren KI-Dienstleister übermittelt (siehe Punkt 5). Du kannst die Einwilligung jederzeit widerrufen, indem du die Angaben in den Einstellungen entfernst. Die App funktioniert auch ohne sie.</p>
+  </div>
 
-<h2>3. Zweck der Datenverarbeitung</h2>
-<p>Deine Daten werden ausschließlich verwendet, um:</p>
-<ul>
-  <li>dein persönliches Kochbuch zu speichern und anzuzeigen</li>
-  <li>personalisierte KI-Antworten basierend auf deinen Vorlieben zu erstellen</li>
-  <li>den Dienst bereitzustellen und technisch zu betreiben</li>
-</ul>
+  <div class="card">
+    <h2>4. Wo deine Daten liegen</h2>
+    <p>Deine Daten liegen bei Supabase (Supabase Inc.) auf Servern in der EU (Irland). Supabase ist unser Auftragsverarbeiter und speichert auch die Fotos. Fotos von Rezepten, Etiketten und dein Profilbild werden über eine nicht erratbare Internetadresse angezeigt. Wer diese Adresse kennt, kann das Bild sehen.</p>
+    <p>E-Mails zum Zurücksetzen des Passworts verschickt Supabase in unserem Auftrag.</p>
+    <p>Barcode-Scan: Die App sendet nur die Nummer des Barcodes an die freie Produktdatenbank Open Food Facts, um den Produktnamen zu finden. Persönliche Daten werden dabei nicht übertragen.</p>
+    <p>Apple und Google verarbeiten beim Herunterladen der App eigene Daten nach ihren Datenschutzbestimmungen.</p>
+  </div>
 
-<h2>4. Drittanbieter</h2>
-<p>Wir nutzen folgende externe Dienste:</p>
-<ul>
-  <li><strong>Supabase</strong> (Datenbankhosting, EU-Server) – zur sicheren Speicherung deiner Daten</li>
-  <li><strong>Anthropic Claude API</strong> – zur KI-gestützten Rezepterkennung und Chat-Funktion. Fotos und Texte werden zur Verarbeitung übermittelt, aber nicht dauerhaft gespeichert.</li>
-</ul>
+  <div class="card">
+    <h2>5. KI-Funktionen (Anthropic)</h2>
+    <p>Für den Rezept-Scan, die Nährwert-Berechnung, den Erni-Chat, das Erkennen von Etiketten und die Vorschläge „Passt zu“ nutzt my.erni die Claude API von Anthropic (Anthropic PBC, USA). Übermittelt werden nur die Inhalte, die für die Funktion nötig sind: zum Beispiel das Foto oder der Link eines Rezepts, Zutatenlisten, deine Chat-Nachrichten, eine kurze Übersicht deines Vorrats und Weinkellers sowie deine Unverträglichkeiten und Ernährungsform. Name und E-Mail-Adresse werden nicht übermittelt.</p>
+    <p>Anthropic sitzt in den USA. Die Übermittlung ist durch die EU-Standardvertragsklauseln abgesichert. Anthropic verwendet die Daten nach eigenen Angaben nicht zum Training und löscht API-Anfragen in der Regel nach 30 Tagen.</p>
+  </div>
 
-<h2>5. Datenlöschung</h2>
-<p>Du kannst dein Konto und alle gespeicherten Daten jederzeit direkt in der App unter <strong>Einstellungen → Konto → Konto löschen</strong> vollständig löschen.</p>
+  <div class="card">
+    <h2>6. Familie – was andere sehen</h2>
+    <p>Wenn du eine Familie gründest oder einer beitrittst (höchstens 6 Konten), sehen alle Mitglieder:</p><ul><li>die geteilten Rezepte und Sammlungen</li><li>den Wochenplan und die Einkaufsliste (inklusive, wer etwas abgehakt hat)</li><li>den Vorrat und den Weinkeller</li><li>alle Bewertungen von Rezepten und Weinen, jeweils mit Anzeigename</li><li>deinen Anzeigenamen in der Familie</li></ul>
+    <p>Privat bleiben: deine E-Mail-Adresse, dein Profil, deine Ernährungsform, Unverträglichkeiten und Gesundheitsmodi, deine Favoriten, „Deine Version“ eines Rezepts und dein Chat mit Erni.</p>
+    <p>Du kannst die Familie jederzeit verlassen. Deine selbst angelegten Rezepte nimmst du mit, Wochenplan und Vorrat bleiben bei der Familie. Löschst du dein Konto, bleiben die geteilten Inhalte für die anderen Mitglieder erhalten. Deine privaten Daten und deine eigenen Bewertungen werden gelöscht.</p>
+  </div>
 
-<h2>6. Datensicherheit</h2>
-<p>Alle Daten werden verschlüsselt übertragen (HTTPS). Der Zugriff auf deine Daten ist durch Authentifizierung geschützt und nur für dich persönlich möglich.</p>
+  <div class="card">
+    <h2>7. Rechtsgrundlagen und Speicherdauer</h2>
+    <p>Wir verarbeiten deine Daten, um dir die App bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Gesundheitsangaben verarbeiten wir nur mit deiner Einwilligung (Art. 9 Abs. 2 lit. a DSGVO). Feedback und Fragebogen beruhen auf deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die Sicherheit der App und das Verhindern von Missbrauch sind unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <p>Wir speichern deine Daten, solange du ein Konto hast. Löschst du dein Konto, werden deine Daten sofort gelöscht. Ausgenommen sind Inhalte, die du mit deiner Familie geteilt hast (siehe Punkt 6). Sicherungskopien beim Dienstleister werden nach spätestens einigen Wochen überschrieben.</p>
+  </div>
 
-<h2>7. Deine Rechte</h2>
-<p>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten. Für Anfragen wende dich an: <a href="mailto:erni.meinkochbuch@gmail.com">erni.meinkochbuch@gmail.com</a></p>
+  <div class="card">
+    <h2>8. Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit sowie das Recht, der Verarbeitung zu widersprechen. Eine Einwilligung kannst du jederzeit für die Zukunft widerrufen.</p>
+    <p>Dein Konto und alle deine Daten löschst du direkt in den Einstellungen unter „Konto &amp; Daten löschen“. Für alle anderen Anliegen schreib an <a href="mailto:erni.meinkochbuch@gmail.com.">erni.meinkochbuch@gmail.com.</a></p>
+    <p>Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der Behörde deines Bundeslandes.</p>
+  </div>
 
-<h2>8. Kontakt</h2>
-<p>Bei Fragen zum Datenschutz erreichst du uns unter:<br>
-<a href="mailto:erni.meinkochbuch@gmail.com">erni.meinkochbuch@gmail.com</a></p>
+  <div class="card">
+    <h2>9. Änderungen</h2>
+    <p>Wenn sich die App ändert, passen wir diese Erklärung an. Bei wesentlichen Änderungen informieren wir dich in der App.</p>
+    <p>Stand: Dezember 2026</p>
+  </div>
 
+  <h1 class="teil">Nutzungsbedingungen (AGB)</h1>
+
+  <div class="card">
+    <h2>1. Geltung und Leistung</h2>
+    <p>Diese Bedingungen gelten für die Nutzung der App my.erni. Mit dem Anlegen eines Kontos stimmst du ihnen zu.</p>
+    <p>my.erni ist ein digitales Kochbuch mit Rezept-Scan, Wochenplan, Einkaufsliste, Vorrat, Weinkeller und dem KI-Assistenten Erni. Wir können Funktionen ändern, erweitern oder einstellen. Ein Anspruch auf bestimmte Funktionen oder auf ständige Erreichbarkeit besteht nicht.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Kosten – heute und in Zukunft</h2>
+    <p>my.erni ist derzeit kostenlos. Für einzelne Funktionen gelten monatliche Kontingente, zum Beispiel für Scans oder den Erni-Chat. Wir können die Kontingente ändern.</p>
+    <p>my.erni kann in Zukunft ganz oder teilweise kostenpflichtig werden, zum Beispiel als Abo oder durch kostenpflichtige Zusatzfunktionen. Dann kann es sein, dass manche Funktionen nur noch mit einem Abo nutzbar sind oder kostenlos nur eingeschränkt.</p>
+    <p>Ohne deine ausdrückliche Zustimmung zahlst du nie etwas. Den Preis siehst du immer vorher. Gekauft wird über den App Store bzw. Google Play, dort gelten deren Bedingungen, auch für Kündigung und Erstattung. Wir bemühen uns, dass du deine bis dahin gespeicherten Rezepte weiter ansehen oder über „Teilen“ mitnehmen kannst.</p>
+  </div>
+
+  <div class="card">
+    <h2>3. Mindestalter</h2>
+    <p>Du musst mindestens 16 Jahre alt sein, um ein Konto anzulegen. Die Funktionen rund um Wein (Weinkeller, Weinkarte, Weinstatistik, Wein-Wissen, Empfehlungen) richten sich nur an Erwachsene. Bitte trink verantwortungsvoll.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Dein Konto</h2>
+    <p>Halte dein Passwort geheim. Du bist für alles verantwortlich, was mit deinem Konto geschieht. Ein Konto ist für eine Person gedacht. Wer mit anderen teilen möchte, nutzt die Familie.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Deine Inhalte</h2>
+    <p>Die Rechte an deinen Inhalten bleiben bei dir. Du erlaubst uns nur, sie zu speichern, für dich zu verarbeiten und den Mitgliedern deiner Familie anzuzeigen.</p>
+    <p>Viele Rezepte aus Kochbüchern, Zeitschriften und Webseiten sind urheberrechtlich geschützt. Gescannte oder importierte Rezepte sind nur für deinen privaten Gebrauch und den deiner Familie bestimmt. Du bist dafür verantwortlich, dass du die Inhalte speichern und teilen darfst. Lade keine rechtswidrigen, beleidigenden oder fremden persönlichen Inhalte hoch.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Familie</h2>
+    <p>Lade nur Menschen ein, denen du vertraust. Alle Mitglieder können geteilte Inhalte sehen, ändern und löschen. Wer die Familie verwaltet, kann Mitglieder entfernen. Für Streit unter Mitgliedern und für Inhalte, die ein Mitglied ändert oder löscht, sind wir nicht verantwortlich.</p>
+  </div>
+
+  <div class="card">
+    <h2>7. KI, Nährwerte und Gesundheit</h2>
+    <p>Ernis Antworten, Rezeptanpassungen, Nährwerte, Mengen, Haltbarkeiten, Trinkfenster und Weinempfehlungen werden automatisch erstellt. Sie können unvollständig oder falsch sein. Sie sind Vorschläge und keine geprüften Angaben.</p>
+    <p>Prüfe bei Allergien und Unverträglichkeiten immer selbst die Zutaten und die Verpackung. Achte selbst darauf, ob Lebensmittel noch genießbar sind. my.erni ersetzt keine ärztliche, medizinische oder ernährungstherapeutische Beratung.</p>
+  </div>
+
+  <div class="card">
+    <h2>8. Haftung</h2>
+    <p>Solange du my.erni kostenlos nutzt, haften wir nur bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit und nach dem Produkthaftungsgesetz.</p>
+    <p>Nutzt du ein kostenpflichtiges Angebot, haften wir zusätzlich bei leichter Fahrlässigkeit, aber nur wenn eine wesentliche Pflicht verletzt wird, auf die du dich verlassen darfst, und nur für den typischen, vorhersehbaren Schaden. Im Übrigen ist die Haftung ausgeschlossen.</p>
+    <p>Wir bemühen uns um eine sichere Speicherung, können aber keinen Datenverlust ausschließen. Wichtige Rezepte solltest du zusätzlich selbst sichern, zum Beispiel über „Teilen“.</p>
+  </div>
+
+  <div class="card">
+    <h2>9. Kündigung und Sperrung</h2>
+    <p>Du kannst dein Konto jederzeit in den Einstellungen löschen. Wir können Konten sperren oder löschen, wenn sie gegen diese Bedingungen verstoßen oder die App missbräuchlich nutzen, zum Beispiel durch automatisierte Massenanfragen. Wenn wir die App einstellen, sagen wir dir möglichst früh vorher Bescheid.</p>
+  </div>
+
+  <div class="card">
+    <h2>10. Änderungen und Recht</h2>
+    <p>Wir können diese Bedingungen anpassen, wenn sich die App oder die Rechtslage ändert. Über wesentliche Änderungen informieren wir dich vorher in der App. Nutzt du die App danach weiter, gelten die neuen Bedingungen. Bist du nicht einverstanden, kannst du dein Konto löschen.</p>
+    <p>Es gilt deutsches Recht. Zwingende Verbraucherschutzvorschriften deines Wohnsitzlandes bleiben unberührt. Ist eine Bestimmung unwirksam, bleiben die übrigen wirksam.</p>
+    <p>Stand: Dezember 2026</p>
+  </div>
+
+  <footer><p>Stand: Dezember 2026 · my.erni</p></footer>
 </body>
 </html>
